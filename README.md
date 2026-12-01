@@ -19,7 +19,23 @@
 
 ### Macierz odpowiedzialności (RACI)
 
-[Wklejcie i uzupełnijcie tabelę RACI z pliku „role_w_zespole.md”.]
+R = wykonuje, A = odpowiada (tylko jedna osoba), C = konsultowany, I = informowany
+
+| Sekcja dokumentacji | PM | Analityk | Architekt | UX/UI | QA/wdrożenie |
+|---|---|---|---|---|---|
+| 00 Zarządzanie projektem | A | C | C | C | R |
+| 01 Wizja i zakres | A | R | C | C | I |
+| 02 Słownik | C | A | R | C | I |
+| 03 Wymagania | C | A | C | R | R |
+| 04 Procesy i UC | I | A | R | C | C |
+| 05 Architektura | C | C | A | I | R |
+| 06 Model danych | I | C | A | I | C |
+| 07 Interfejs | C | R | I | A | C |
+| 08 Bezpieczeństwo | C | C | A | C | R |
+| 09 Wdrożenie | I | I | C | I | A |
+| 10 Testy | C | R | C | C | A |
+| 11 Plan realizacji | A | C | R | R | R |
+| Macierz śledzenia | C | R | C | C | A |
 
 ## Dokumentacja
 
