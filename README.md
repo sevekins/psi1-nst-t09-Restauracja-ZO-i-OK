@@ -41,19 +41,19 @@ R = wykonuje, A = odpowiada (tylko jedna osoba), C = konsultowany, I = informowa
 
 | Nr | Dokument | Właściciel | Status |
 |---|---|---|---|
-| 00 | [Zarządzanie projektem](docs/00_zarzadzanie.md) | | ⬜ |
-| 01 | [Wizja i zakres](docs/01_wizja_i_zakres.md) | | ⬜ |
-| 02 | [Słownik pojęć](docs/02_slownik.md) | | ⬜ |
-| 03 | [Wymagania](docs/03_wymagania.md) | | ⬜ |
-| 04 | [Procesy i przypadki użycia](docs/04_procesy_i_przypadki_uzycia.md) | | ⬜ |
-| 05 | [Architektura](docs/05_architektura.md) + [ADR](docs/adr/) | | ⬜ |
-| 06 | [Model danych](docs/06_model_danych.md) | | ⬜ |
-| 07 | [Interfejs użytkownika](docs/07_interfejs_uzytkownika.md) + [makiety](docs/makiety/) | | ⬜ |
-| 08 | [Bezpieczeństwo](docs/08_bezpieczenstwo.md) | | ⬜ |
-| 09 | [Wdrożenie](docs/09_wdrozenie.md) | | ⬜ |
-| 10 | [Testy i jakość](docs/10_testy_i_jakosc.md) | | ⬜ |
-| 11 | [Plan realizacji cz. 2](docs/11_plan_realizacji.md) | | ⬜ |
-| — | [Macierz śledzenia wymagań](docs/macierz_sledzenia.md) | | ⬜ |
+| 00 | [Zarządzanie projektem](docs/00_zarzadzanie.md) | PM | 🟨 |
+| 01 | [Wizja i zakres](docs/01_wizja_i_zakres.md) | PM | ⬜ |
+| 02 | [Słownik pojęć](docs/02_slownik.md) | Analityk | ⬜ |
+| 03 | [Wymagania](docs/03_wymagania.md) | Analityk | ⬜ |
+| 04 | [Procesy i przypadki użycia](docs/04_procesy_i_przypadki_uzycia.md) | Analityk | ⬜ |
+| 05 | [Architektura](docs/05_architektura.md) + [ADR](docs/adr/) | Architekt | ⬜ |
+| 06 | [Model danych](docs/06_model_danych.md) | Architekt | ⬜ |
+| 07 | [Interfejs użytkownika](docs/07_interfejs_uzytkownika.md) + [makiety](docs/makiety/) | UX/UI | ⬜ |
+| 08 | [Bezpieczeństwo](docs/08_bezpieczenstwo.md) | Architekt | ⬜ |
+| 09 | [Wdrożenie](docs/09_wdrozenie.md) | QA/Wdrozenie | ⬜ |
+| 10 | [Testy i jakość](docs/10_testy_i_jakosc.md) | QA/Wdrozenie | ⬜ |
+| 11 | [Plan realizacji cz. 2](docs/11_plan_realizacji.md) | PM | ⬜ |
+| — | [Macierz śledzenia wymagań](docs/macierz_sledzenia.md) | QA/Wdrozenie | ⬜ |
 
 Statusy: ⬜ nie rozpoczęto · 🟨 w trakcie · 🟩 gotowe do recenzji · ✅ zatwierdzone
 
