@@ -61,11 +61,11 @@ Statusy: ⬜ nie rozpoczęto · 🟨 w trakcie · 🟩 gotowe do recenzji · ✅
 
 | Tag | Zawartość | Termin | Oddano |
 |---|---|---|---|
-| `m1` | repozytorium i tablica zadań, zespół i RACI, wizja i zakres, interesariusze, rejestr ryzyk, wstępny słownik, ćwiczenie git, pytania do wywiadu | | |
-| `m2` | słownik, wymagania WF/WNF z MoSCoW, reguły biznesowe, historyjki z kryteriami akceptacji, C4 kontekst, protokół wywiadu, aktualizacja zakresu | | |
+| `m1` | repozytorium i tablica zadań, zespół i RACI, wizja i zakres, interesariusze, rejestr ryzyk, wstępny słownik, ćwiczenie git, pytania do wywiadu | 06.12.2026 | |
+| `m2` | słownik, wymagania WF/WNF z MoSCoW, reguły biznesowe, historyjki z kryteriami akceptacji, C4 kontekst, protokół wywiadu, aktualizacja zakresu | 06.12.2026 | |
 | `m3` | UC, procesy, model dziedziny, ERD, architektura, ADR, bezpieczeństwo | | |
 | `m4` | UI, wdrożenie, testy, plan realizacji, macierz śledzenia | | |
-| `v1.0` | wersja końcowa | | |
+| `v1.0` | wersja końcowa |  | |
 
 ## Konwencje
 
