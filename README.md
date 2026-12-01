@@ -5,7 +5,7 @@
 
 ## O systemie
 
-[2–4 zdania: jaki problem rozwiązuje system, dla kogo jest i jaka jest jego główna wartość.]
+System obsługi restauracji przetwarza zamówienia online z odbiorem/dostawą oraz zamówienia przyjmowane przez kelnerów przy stolikach. Kuchnia widzi wszystkie zamówienia w czasie rzeczywistym. System jest skierowany dla pracowników restauracji. System poprawia jakość współpracy pomiędzy wszystkimi pracownikami.
 
 ## Zespół
 
