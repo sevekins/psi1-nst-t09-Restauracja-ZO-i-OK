@@ -14,8 +14,8 @@ System obsługi restauracji przetwarza zamówienia online z odbiorem/dostawą or
 | Serhii Sevekin | @sevekins | Kierownik projektu | |
 | Wojciech Kamiński | @wkaminski45-ops | Analityk wymagań | |
 | Ksawier Michalik | @KsawierM | Architekt / projektant BD | |
-| Jakub Kanadys | skull879 | Projektant UX/UI | |
-| Jakub Kanadys | skull879 | QA / wdrożenie | |
+| Jakub Kanadys | @skull879 | Projektant UX/UI | |
+| Jakub Kanadys | @skull879 | QA / wdrożenie | |
 
 ### Macierz odpowiedzialności (RACI)
 
