@@ -12,7 +12,7 @@
 | Osoba | Login GitHub/GitLab | Rola główna | Role dodatkowe |
 |---|---|---|---|
 | Serhii Sevekin | @sevekins | Kierownik projektu | |
-| Imię Nazwisko | @login | Analityk wymagań | |
+| Wojciech Kamiński | @wkaminski45-ops | Analityk wymagań | |
 | Imię Nazwisko | @login | Architekt / projektant BD | |
 | Imię Nazwisko | @login | Projektant UX/UI | |
 | Imię Nazwisko | @login | QA / wdrożenie | |
