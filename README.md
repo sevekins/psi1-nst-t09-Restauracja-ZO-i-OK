@@ -14,8 +14,8 @@
 | Serhii Sevekin | @sevekins | Kierownik projektu | |
 | Wojciech Kamiński | @wkaminski45-ops | Analityk wymagań | |
 | Ksawier Michalik | @KsawierM | Architekt / projektant BD | |
-| Imię Nazwisko | @login | Projektant UX/UI | |
-| Imię Nazwisko | @login | QA / wdrożenie | |
+| Jakub Kanadys | @login | Projektant UX/UI | |
+| Jakub Kanadys | @login | QA / wdrożenie | |
 
 ### Macierz odpowiedzialności (RACI)
 
