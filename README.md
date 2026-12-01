@@ -13,7 +13,7 @@
 |---|---|---|---|
 | Serhii Sevekin | @sevekins | Kierownik projektu | |
 | Wojciech Kamiński | @wkaminski45-ops | Analityk wymagań | |
-| Imię Nazwisko | @login | Architekt / projektant BD | |
+| Ksawier Michalik | @KsawierM | Architekt / projektant BD | |
 | Imię Nazwisko | @login | Projektant UX/UI | |
 | Imię Nazwisko | @login | QA / wdrożenie | |
 
