@@ -1,7 +1,7 @@
-# [Nazwa systemu]
+# System obsługi Restauracji
 
 > Projekt zespołowy systemu informatycznego, cz. 1 (dokumentacja), semestr zimowy 2026/27, studia niestacjonarne.
-> Temat nr **[XX]**: [tytuł tematu z listy]
+> Temat nr **[09]**: [Restauracja: zamówienia online i obsługa kuchni]
 
 ## O systemie
 
