@@ -32,9 +32,9 @@ Umożliwić menedżerowi wygenerowanie **dobowego raportu sprzedaży w ≤ 5 s**
 | INT-03 | Kucharz | realizacja zamówień, statusy | wysoki | wysoki | zarządzaj blisko |
 | INT-04 | Menedżer restauracji | menu, raporty, nadzór | wysoki | wysoki | zarządzaj blisko |
 | INT-05 | Administrator systemu | konta, bezpieczeństwo, backup | średni | średni | utrzymuj zadowolenie |
-| INT-06 | Właściciel lokalu | wyniki finansowe | wysoki | średni | utrzymuj zadowolenie |
-| INT-07 | Dostawca bramki płatniczej | integracja płatności | średni | niski | monitoruj |
-| INT-08 | Urząd skarbowy / organy | zgodność fiskalna, RODO | wysoki | niski | monitoruj |
+| INT-06 | Właściciel lokalu (Decydent) | podejmuje decyzje finansowe, ustala budżet | wysoki | średni | utrzymuj zadowolenie |
+| INT-07 | Urząd skarbowy / organy (Regulator) | zgodność fiskalna, RODO | wysoki | niski | monitoruj |
+| INT-08 | Dostawca bramki płatniczej (System zewn.) | integracja płatności online | średni | niski | monitoruj |
 
 ### Mapa interesariuszy (macierz wpływ × zainteresowanie)
 
@@ -62,6 +62,7 @@ Umożliwić menedżerowi wygenerowanie **dobowego raportu sprzedaży w ≤ 5 s**
 Zakres MVP (must-have na `v1.0`):
 - Rezerwacje stolików (PU_01, PU_06) z walidacją dostępności i statusami stolika.
 - Zamówienia kelnerskie i kuchenne (PU_07–PU_09, PU_13–PU_14) z przypisaniem do stolika i statusami.
+- Zamówienia online przez kod QR (klient przy stoliku) oraz z odbiorem osobistym (Pickup).
 - Zarządzanie menu i dostępnością dań (PU_15, PU_16).
 - Płatności stacjonarne (PU_11) + generowanie rachunku/paragonu (WF-17, WF-19).
 - Logowanie i role (WF-25, WF-26) + logowanie zdarzeń (WNF-16).
@@ -69,11 +70,11 @@ Zakres MVP (must-have na `v1.0`):
 
 ## 6. Poza zakresem (Out of scope)
 
+- **Moduł dostaw (logistyka kurierska)** — decyzja podjęta po wywiadzie (Z-01, ADR-0006). System obsłuży tylko zamówienia na miejscu i odbiór osobisty.
 - **Moduł magazynowy / gospodarka składnikami** — integracja tylko przez import, bez zarządzania stanami w v1.0.
-- **Aplikacja mobilna klienta i pełny panel samoobsługowy QR** — prototyp, ale nie MVP; rezerwacje/zamówienia klienta realizowane przez kelnera lub prosty formularz WWW.
+- **Pełna aplikacja mobilna klienta (iOS/Android)** — w MVP klient korzysta z interfejsu webowego (PWA) po zeskanowaniu kodu QR.
 - **Zaawansowana analityka BI i prognozowanie popytu** — poza v1.0.
 - **Integracja z systemami kadrowo-płacowymi** — tylko zapewnienie braku konfliktów (WNF-19), bez pełnej integracji.
-- **Dostawy i zamówienia online z dowozem** — temat cz. 2, poza obecnym zakresem.
 
 ## 7. Systemy zewnętrzne
 
