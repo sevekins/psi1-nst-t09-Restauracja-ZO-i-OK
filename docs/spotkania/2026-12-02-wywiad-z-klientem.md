@@ -1,8 +1,8 @@
 # Wywiad z klientem — System obsługi Restauracji
 
-Data: 2026-12-02  
+Data spotkania: 2026-12-02  
+Data aktualizacji: 2026-12-05  
 Miejsce: spotkanie online (Discord) / sala zajęciowa  
-Czas trwania: ok. 45–60 minut
 
 ## 1. Cel wywiadu
 
