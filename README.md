@@ -41,8 +41,8 @@ R = wykonuje, A = odpowiada (tylko jedna osoba), C = konsultowany, I = informowa
 
 | Nr | Dokument | Właściciel | Status |
 |---|---|---|---|
-| 00 | [Zarządzanie projektem](docs/00_zarzadzanie.md) | PM | 🟨 |
-| 01 | [Wizja i zakres](docs/01_wizja_i_zakres.md) | PM | ⬜ |
+| 00 | [Zarządzanie projektem](docs/00_zarzadzanie.md) | PM | 🟩 |
+| 01 | [Wizja i zakres](docs/01_wizja_i_zakres.md) | PM | 🟩 |
 | 02 | [Słownik pojęć](docs/02_slownik.md) | Analityk | ⬜ |
 | 03 | [Wymagania](docs/03_wymagania.md) | Analityk | ⬜ |
 | 04 | [Procesy i przypadki użycia](docs/04_procesy_i_przypadki_uzycia.md) | Analityk | ⬜ |
