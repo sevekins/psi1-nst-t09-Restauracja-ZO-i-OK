@@ -37,7 +37,7 @@ Zespół liczy 4 osoby, dlatego role UX/UI oraz QA/wdrożenie zostały połączo
 | Tag | Zawartość | Termin | Status |
 |---|---|---|---|
 | `m1` | Repozytorium, tablica zadań, zespół i RACI, wizja i zakres, interesariusze, rejestr ryzyk, wstępny słownik, ćwiczenie git, pytania do wywiadu | 06.12.2026 | 🟨 |
-| `m2` | Słownik, wymagania WF/WNF z MoSCoW, reguły biznesowe, historyjki z kryteriami akceptacji, C4 kontekst, protokół wywiadu, aktualizacja zakresu | 06.12.2026 | ⬜ |
+| `m2` | Słownik, wymagania WF/WNF z MoSCoW, reguły biznesowe, historyjki z kryteriami akceptacji, C4 kontekst, protokół wywiadu, aktualizacja zakresu | 06.12.2026 | 🟨 |
 | `m3` | UC, procesy, model dziedziny, ERD, architektura, ADR, bezpieczeństwo | — | ⬜ |
 | `m4` | UI, wdrożenie, testy, plan realizacji, macierz śledzenia | — | ⬜ |
 | `v1.0` | Wersja końcowa dokumentacji i systemu | — | ⬜ |
@@ -56,6 +56,7 @@ Ocena: P — prawdopodobieństwo (1–5), W — wpływ (1–5), E = P×W.
 | RYZ-06 | Przekroczenie czasu odpowiedzi przy szczycie (20 kelnerów, 10 kucharzy, 50 zamówień) | 2 | 4 | 8 | Testy wydajnościowe, indeksy BD, cache menu, limity zapytań | Architekt |
 | RYZ-07 | Utrata danych przy awarii zasilania | 2 | 5 | 10 | Backup co 6h, UPS ≥15 min, transakcyjność, WAL, tryb offline z synchronizacją | Architekt |
 | RYZ-08 | Niezgodność z RODO / przepisami fiskalnymi | 2 | 5 | 10 | Konsultacja prawa, anonimizacja, retencja 5 lat, audyt logów | PM/Architekt |
+| RYZ-09 | Klient oczekuje modułu dostaw (logistyki kurierskiej) | 3 | 5 | 15 | Zapisano jako "Won't (this time)"; skupiamy się na odbiorach osobistych (Pickup). Zapisano decyzję ADR-0006. | PM | 2026-12-05 |
 
 ## 4. Dziennik decyzji (ADR — skrót)
 
@@ -68,3 +69,4 @@ Pełne ADR w `docs/05_architektura.md`. Poniżej rejestr decyzji projektowych.
 | ADR-0003 | 2026-11-11 | Model pracy iteracyjny z tagami m1–m4 | Ograniczony czas semestru | Wczesne MVP, przyrostowa dokumentacja |
 | ADR-0004 | 2026-11-11 | System działa w LAN z opcjonalnym dostępem do internetu (płatności) | Wymóg WNF-17 | Architektura lokalna + adapter do bramki płatniczej |
 | ADR-0005 | 2026-11-11 | MVP = moduły: rezerwacje, zamówienia (kelner/kuchnia), menu, płatności stacjonarne | Ograniczenie zakresu semestru | Reklamacje, raporty zaawansowane, aplikacja klienta — poza MVP |
+| ADR-0006 | 2026-12-05 | Odrzucenie obsługi dostaw (kurierów) w wersji MVP | Zwrot akcji Z-01 z wywiadu (klient zapytał o dostawy) | System obsłuży tylko DINE_IN (na miejscu) i PICKUP (odbiór osobisty). Zapisano w 01 jako Poza zakresem. Zaktualizowano słownik. |
