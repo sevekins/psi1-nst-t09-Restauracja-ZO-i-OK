@@ -7,18 +7,53 @@
 ## 5.2. Diagram kontekstu (C4, poziom 1)
 
 ```mermaid
-C4Context
-    title Diagram kontekstu – System rezerwacji
-    Person(klient, "Klient", "Rezerwuje zasoby")
-    Person(admin, "Administrator", "Zarządza zasobami")
-    System(sys, "System rezerwacji", "Umożliwia rezerwację zasobów")
-    System_Ext(mail, "Serwer e-mail", "Wysyła powiadomienia")
-    Rel(klient, sys, "Używa", "HTTPS")
-    Rel(admin, sys, "Konfiguruje", "HTTPS")
-    Rel(sys, mail, "Wysyła e-maile", "SMTP")
+flowchart TB
+    %% Aktorzy (górny rząd)
+    klient["<b>Klient</b><br/>[Person]<br/>Przegląda Menu, rezerwuje Stolik<br/>i składa Zamówienie"]
+    kelner["<b>Kelner</b><br/>[Person]<br/>Zarządza Stolikami, obsługuje<br/>Zamówienia i rozliczenia"]
+    kucharz["<b>Kucharz</b><br/>[Person]<br/>Odbiera Zamówienia i przygotowuje<br/>dania przed Terminem"]
+
+    %% System główny (środkowy rząd)
+    subgraph granica ["Granica systemu"]
+        sys["<b>System Restauracji</b><br/>[Software System]<br/>Obsługuje Menu, Stoliki, Rezerwacje,<br/>Zamówienia oraz rozliczenia"]
+    end
+
+    %% Systemy zewnętrzne (dolny rząd)
+    mail["<b>Serwer e-mail / SMS</b><br/>[External System]<br/>Wysyła potwierdzenia Rezerwacji<br/>oraz Faktury"]
+    terminal["<b>Terminal płatniczy</b><br/>[External System]<br/>Obsługuje płatności bezgotówkowe<br/>za Zamówienie"]
+    drukarka["<b>Drukarka fiskalna</b><br/>[External System]<br/>Rejestruje sprzedaż i drukuje<br/>Paragon"]
+    gus["<b>Baza GUS (API NIP)</b><br/>[External System]<br/>Pobiera dane firmy po numerze<br/>NIP do Faktury"]
+
+    %% Relacje aktorów z systemem
+    klient -->|"Przegląda Menu, rezerwuje, zamawia<br/>[HTTPS]"| sys
+    kelner -->|"Obsługuje Stoliki, Zamówienia, rachunki<br/>[HTTPS]"| sys
+    kucharz -->|"Realizuje Zamówienia z Menu<br/>[HTTPS]"| sys
+
+    %% Relacje systemu z systemami zewnętrznymi
+    sys -->|"Wysyła powiadomienia i Faktury<br/>[SMTP / HTTPS]"| mail
+    sys <-->|"Autoryzacja i status płatności<br/>[HTTPS]"| terminal
+    sys <-->|"Fiskalizacja i numer Paragonu<br/>[TCP/IP]"| drukarka
+    sys <-->|"Zapytanie NIP i dane firmy<br/>[REST API]"| gus
+
+    %% Style w standardzie C4
+    classDef person fill:#08427b,stroke:#052e56,color:#ffffff
+    classDef system fill:#1168bd,stroke:#0b4884,color:#ffffff
+    classDef ext fill:#666666,stroke:#444444,color:#ffffff
+
+    class klient,kelner,kucharz person
+    class sys system
+    class mail,terminal,drukarka,gus ext
+    style granica fill:none,stroke:#888888,stroke-dasharray: 5 5
 ```
 
-<!-- Jeśli C4Context nie renderuje się poprawnie, użyjcie flowchart z opisanymi węzłami. -->
+### Systemy zewnętrzne
+
+| System zewnętrzny | Przekazywane dane | Kierunek przepływu | Zachowanie w przypadku awarii |
+| :--- | :--- | :--- | :--- |
+| **Serwer e-mail / SMS** | Adres e-mail lub numer telefonu Klienta, potwierdzenie statusu Rezerwacji, plik Faktury (wyjście) | Jednokierunkowy (System → Serwer) | Wiadomość trafia do kolejki ponowień (maks. 3 próby co 2 minuty). Awaria nie blokuje zapisania Rezerwacji ani wystawienia Faktury w lokalu. |
+| **Terminal płatniczy** | ID i kwota Zamówienia (wyjście); potwierdzenie lub odrzucenie płatności (wejście) | Dwukierunkowy | Zamówienie pozostaje nieopłacone. Kelner dostaje komunikat o błędzie połączenia i może ponowić próbę lub przyjąć płatność gotówką. |
+| **Drukarka fiskalna** | Pozycje Zamówienia z Menu, kwota łączna, forma płatności (wyjście); numer Paragonu lub kod błędu (wejście) | Dwukierunkowy | Dane Paragonu trafiają do lokalnej kolejki wydruków z ponawianiem co 30 s. Kelner widzi alert o błędzie drukarki i nie może zamknąć rozliczenia do czasu usunięcia usterki. |
+| **Baza GUS (API NIP)** | Numer NIP podany przez Klienta (wyjście); nazwa i adres firmy do Faktury (wejście) | Dwukierunkowy | Po 5 sekundach braku odpowiedzi system przerywa pobieranie i otwiera formularz do ręcznego wpisania danych firmy przez Kelnera. |
 
 ## 5.3. Diagram kontenerów (C4, poziom 2)
 
